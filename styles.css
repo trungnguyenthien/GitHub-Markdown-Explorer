@@ -615,7 +615,9 @@ body.mobile-app {
 }
 
 .viewer-body.selection-locked a,
+.viewer-body.selection-locked a *,
 .viewer-body.selection-locked button,
+.viewer-body.selection-locked button *,
 .viewer-body.selection-locked input,
 .viewer-body.selection-locked textarea,
 .viewer-body.selection-locked summary,
@@ -623,6 +625,18 @@ body.mobile-app {
 .viewer-body.selection-locked .mermaid {
   pointer-events: auto !important;
   cursor: pointer !important;
+}
+
+/* Reader Links Styling & Tap Feedback */
+.markdown-body a {
+  cursor: pointer;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  transition: opacity 0.15s ease;
+}
+
+.markdown-body a:active {
+  opacity: 0.65;
 }
 
 .viewer-body.is-editing,

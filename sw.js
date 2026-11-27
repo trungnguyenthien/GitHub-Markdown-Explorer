@@ -2,18 +2,18 @@
    GitHub Markdown Explorer - Service Worker (Offline PWA Engine)
    ========================================================================== */
 
-const CACHE_NAME = 'gh-md-explorer-v51';
+const CACHE_NAME = 'gh-md-explorer-v52';
 
 // Static assets to precache (App Shell & CDN Dependencies)
 const PRECACHE_ASSETS = [
   './',
   './index.html',
   './styles.css',
-  './styles.css?v=51',
+  './styles.css?v=52',
   './app.js',
-  './app.js?v=51',
+  './app.js?v=52',
   './manifest.webmanifest',
-  './manifest.webmanifest?v=51',
+  './manifest.webmanifest?v=52',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
